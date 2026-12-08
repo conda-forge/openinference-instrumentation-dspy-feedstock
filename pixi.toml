@@ -5,7 +5,7 @@
 
 [workspace]
 name = "openinference-instrumentation-dspy-feedstock"
-version = "2026.11.6"  # conda-smithy version used to generate this file
+version = "2026.12.2"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/openinference-instrumentation-dspy-feedstock"
 authors = ["@conda-forge/openinference-instrumentation-dspy"]
 channels = ["conda-forge"]

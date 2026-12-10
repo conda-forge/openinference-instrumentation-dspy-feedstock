@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.59"
+  version: "0.1.60"
   build_number: 0
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/openinference-instrumentation-dspy/openinference_instrumentation_dspy-${{ version }}.tar.gz
-  sha256: dbb9d7b431598527e21dc271625703d9ff1178678808e11bae3b1f2e31dd4f77
+  sha256: 282f74862aad87479c63da874322ec44bef1308a60bc83577241ad07d6604325
 
 build:
   number: 0
